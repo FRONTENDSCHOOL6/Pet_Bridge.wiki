@@ -1,6 +1,6 @@
 <br>
 
-# 1. Commit 메시지 구조
+# 1. Commit 메시지 구조 😆
 ```
 type(옵션): [#issueNumber - ]Subject  // -> 제목
 
@@ -18,7 +18,7 @@ footer(옵션) // -> 꼬리말
 
 <br>
 
-# 2. Commit Type
+# 2. Commit Type 🐯🐯
 
 Type | 설명
 -- | --
