@@ -1,7 +1,7 @@
 <br>
 <img src= https://github.com/FRONTENDSCHOOL6/Pet_Bridge/assets/115642699/60ab68eb-81bd-4db6-838f-8991d266d952 >
 
-- <a href = https://github.com/FRONTENDSCHOOL6/Pet_Bridge/wiki/coading-convention>Coding Convention 보기</a>
+- <a href = https://github.com/FRONTENDSCHOOL6/Pet_Bridge/wiki/coading-convention>Coading Convention 보기</a>
 - <a href = https://github.com/FRONTENDSCHOOL6/Pet_Bridge/wiki/commit-convention>Commit Convention 보기</a>
 
 # 😝MEMBERS😝
