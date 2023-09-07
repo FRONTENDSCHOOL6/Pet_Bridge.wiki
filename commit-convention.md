@@ -14,6 +14,10 @@ footer(옵션) // -> 꼬리말
 - body: 긴 설명이 필요한 경우에 작성. 최대 75자를 넘기지 않기. 어떻게가 아닌 무엇을 왜 했는지를 작성.
 - footer: * issue tracker ID를 명시하고 싶은 경우에 작성합니다.
 
+## 예시
+[Modify] Header 파일 배경색 수정
+배경색 `#FFF`에서 `FFFDF9`로 변경
+
 <br>
 
 <br>
