@@ -15,8 +15,9 @@ footer(옵션) // -> 꼬리말
 - footer: * issue tracker ID를 명시하고 싶은 경우에 작성합니다.
 
 ## 예시
-[Modify] Header 파일 배경색 수정
-배경색 `#FFF`에서 `FFFDF9`로 변경
+- [Modify] Header 파일 배경색 수정
+
+   배경색 `#FFF`에서 `FFFDF9`로 변경
 
 <br>
 
