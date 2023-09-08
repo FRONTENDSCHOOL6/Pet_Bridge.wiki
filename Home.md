@@ -3,6 +3,8 @@
 
 - <a href = https://github.com/FRONTENDSCHOOL6/Pet_Bridge/wiki/coading-convention>Coading Convention 보기</a>
 - <a href = https://github.com/FRONTENDSCHOOL6/Pet_Bridge/wiki/commit-convention>Commit Convention 보기</a>
+- <a href = https://github.com/FRONTENDSCHOOL6/Pet_Bridge/wiki/%EC%A3%BC%EC%A0%9C-%EB%B0%8F-%EC%8B%9C%EC%95%88>주제 및 시안 보기</a>
+
 
 # 😝MEMBERS😝
 
