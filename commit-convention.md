@@ -2,7 +2,7 @@
 
 # 1. Commit 메시지 구조 😆
 ```
-type(옵션): [Modify] Subject  // -> 제목
+type(옵션): [type] Subject  // -> 제목
 
 body(옵션) //  -> 본문 
 
